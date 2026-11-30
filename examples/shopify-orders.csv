@@ -1,0 +1,6 @@
+Name,Email,Financial Status,Paid at,Created at,Total,Currency,Refunded Amount,Lineitem name,Billing Name,Billing Country,Source
+#1001,ann.lee@example.com,paid,2026-01-05 10:00:00 +0000,2026-01-05 10:00:00 +0000,120.00,USD,0.00,Ceramic Mug,Ann Lee,US,web
+#1001,ann.lee@example.com,,,,,,,Saucer,,,
+#1002,bob.ray@example.com,partially_refunded,2026-02-01 09:00:00 +0000,2026-02-01 09:00:00 +0000,80.00,USD,20.00,Tea Cup,Bob Ray,GB,web
+#1003,ann.lee@example.com,paid,2026-03-01 09:00:00 +0000,2026-03-01 09:00:00 +0000,95.50,USD,0.00,Bowl,Ann Lee,US,instagram
+#1004,cat.moe@example.com,voided,,2026-03-02 09:00:00 +0000,30.00,USD,0,Bowl,Cat Moe,US,web

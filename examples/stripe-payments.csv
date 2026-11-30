@@ -1,0 +1,6 @@
+id,Created date (UTC),Amount,Amount Refunded,Currency,Captured,Converted Amount,Fee,Status,Customer ID,Customer Description,Customer Email,Card Issue Country
+ch_001,2026-01-10 12:00:00,49.00,0.00,usd,true,49.00,1.72,Paid,cus_A1,Dana Ortiz,dana@example.com,US
+ch_002,2026-02-10 12:00:00,49.00,0.00,usd,true,49.00,1.72,Paid,cus_A1,Dana Ortiz,dana@example.com,US
+ch_003,2026-02-11 08:30:00,199.00,199.00,usd,true,199.00,6.07,Refunded,cus_B2,Eli Novak,eli@example.com,DE
+ch_004,2026-03-01 15:45:00,99.00,0.00,eur,true,107.00,3.40,Paid,cus_B2,Eli Novak,eli@example.com,DE
+ch_005,2026-03-05 10:00:00,49.00,0.00,usd,false,0,0,Failed,cus_C3,Fay Kim,fay@example.com,US

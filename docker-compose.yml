@@ -1,0 +1,31 @@
+# PostgreSQL + LTV API/dashboard. Usage:
+#   cp .env.example .env   (set LTV_API_KEY)
+#   docker compose up -d
+#   docker compose run --rm ltv import /imports/orders.csv --analyze
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ltv
+      POSTGRES_PASSWORD: ltv
+      POSTGRES_DB: ltv
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ltv -d ltv"]
+      interval: 5s
+      retries: 10
+  ltv:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://ltv:ltv@db:5432/ltv
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./imports:/imports:ro
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:
